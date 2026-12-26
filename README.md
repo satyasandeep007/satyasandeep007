@@ -1,7 +1,7 @@
 <p align="center">
   <picture>
     <source media="(max-width: 600px)" srcset="./assets/hero-loop-mobile.svg" />
-    <img src="./assets/hero-loop.svg" width="100%" alt="Satya Sandeep, Senior Software Engineer in fintech. I build the systems that move real money. Career: Co-Founder of Nargiz Electric, an EV charging startup, 2018; Independent Consultant building mobile apps and backends, 2019; Software Engineer and acting Tech Lead at Logicarts, a B2B logistics platform, 2020; Senior Software Engineer at Transak, a crypto payments platform, 2021 to present. 7+ years in product engineering, $70M+ monthly volume at Transak, 300+ clients, 9 hackathon wins." />
+    <img src="./assets/hero-loop.svg" width="100%" alt="Satya Sandeep, Senior Software Engineer in fintech. I build the systems that move real money. Career: Co-Founder of Nargiz Electric, an EV charging startup, 2018; Independent Consultant building mobile apps and backends, 2019; Software Engineer and acting Tech Lead at Logicarts, a B2B logistics platform, 2020; Senior Software Engineer at Transak, a crypto payments platform, 2021 to present. 7+ years in product engineering, 150+ countries, 300+ clients, 9 hackathon wins." />
   </picture>
 </p>
 
