@@ -22,7 +22,7 @@
   <a href="https://www.satyasandeep.in/#systems"><img src="./assets/work-screening.svg" width="410" alt="AML wallet screening. Owner of wallet screening on orders and refunds, with safe rollback when a refund fails. Every wallet is screened automatically." /></a>
   <a href="https://www.satyasandeep.in/#systems"><img src="./assets/work-parcels.svg" width="410" alt="Shipment tracking platform, Logicarts. Designed barcode-level traceability from dispatch to last-mile delivery. Helped secure an enterprise contract worth over 2 crore rupees." /></a>
   <a href="https://www.satyasandeep.in/#systems"><img src="./assets/work-fleet.svg" width="410" alt="Fleet visibility, Logicarts. Built GPS telemetry and route planning, integrated with enterprise client systems. Over 200 vehicles, refreshed every minute." /></a>
-  <a href="https://doc-voice.vercel.app/"><img src="./assets/work-voice.svg" width="410" alt="Voice Agent Orchestrator. Turns any website into a voice agent, with answers grounded in its own content using RAG. Live side project." /></a>
+  <a href="https://voice-agent-orchestrator.vercel.app"><img src="./assets/work-voice.svg" width="410" alt="Voice Agent Orchestrator. Turns any website into a voice agent, with answers grounded in its own content using RAG. Live side project." /></a>
 </p>
 
 <p align="center">
