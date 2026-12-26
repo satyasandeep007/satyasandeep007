@@ -1,7 +1,7 @@
 <p align="center">
   <picture>
     <source media="(max-width: 600px)" srcset="./assets/hero-loop-mobile.svg" />
-    <img src="./assets/hero-loop.svg" width="100%" alt="Satya Sandeep, Senior Software Engineer in fintech. I build the systems that move real money. Career: Co-Founder of Nargiz Electric, an EV charging startup, 2018; Independent Consultant building mobile apps and backends, 2019; Software Engineer and acting Tech Lead at Logicarts, a B2B logistics platform, 2020; Senior Software Engineer at Transak, a crypto payments platform, 2021 to present. 7+ years in product engineering, $50M+ monthly transaction volume, 300+ clients, 9 hackathon wins." />
+    <img src="./assets/hero-loop.svg" width="100%" alt="Satya Sandeep, Senior Software Engineer in fintech. I build the systems that move real money. Career: Co-Founder of Nargiz Electric, an EV charging startup, 2018; Independent Consultant building mobile apps and backends, 2019; Software Engineer and acting Tech Lead at Logicarts, a B2B logistics platform, 2020; Senior Software Engineer at Transak, a crypto payments platform, 2021 to present. 7+ years in product engineering, $70M+ monthly volume at Transak, 300+ clients, 9 hackathon wins." />
   </picture>
 </p>
 
@@ -16,8 +16,7 @@
 <h2 align="center">Selected work</h2>
 
 <p align="center">
-  <a href="https://www.satyasandeep.in/#systems"><img src="./assets/work-wallets.svg" width="410" alt="Wallet integration layer. Architected a layer that standardises partner formats onto one core payments API. Over $50M monthly transaction volume." /></a>
-  <a href="https://www.satyasandeep.in/#systems"><img src="./assets/work-ramps.svg" width="410" alt="Crypto on-ramp and off-ramp. End-to-end ownership of purchase and payout flows embedded in a leading wallet. Over $55M in processed volume." /></a>
+  <a href="https://www.satyasandeep.in/#systems"><img src="./assets/work-ramps.svg" width="410" alt="Crypto on-ramp and off-ramp. End-to-end ownership of purchase and payout flows embedded in a leading wallet. About $10M in monthly volume." /></a>
   <a href="https://www.satyasandeep.in/#systems"><img src="./assets/work-platforms.svg" width="410" alt="Account platforms. Owner of the customer and client account platforms behind identity, access, KYC status and fees. About 20M requests a day." /></a>
   <a href="https://www.satyasandeep.in/#systems"><img src="./assets/work-back-office.svg" width="410" alt="Back office platform. Owner of the single, audited path for operational changes across operations, support and compliance. Every change is validated and recorded." /></a>
   <a href="https://www.satyasandeep.in/#systems"><img src="./assets/work-screening.svg" width="410" alt="AML wallet screening. Owner of wallet screening on orders and refunds, with safe rollback when a refund fails. Every wallet is screened automatically." /></a>
